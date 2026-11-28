@@ -1,25 +1,35 @@
-# Como criar um repositório no Github
-Primeiro é necessário ter instalado o __GIT__ no computador.
+# Transforme-se — Estudos de React
 
-Em seguida instalar o __GitHub Desktop__ para facilitar o envio.
+Repositório de atividades práticas de React e Next.js desenvolvidas durante o programa Transforme-se da Serasa.
 
-## Como criar o repositório
-Para criar um repositório novo e enviar para o GitHub, faça:
+## Conteúdo
 
-1. Abrir o __CMD__ na pasta desejada e rodar o comando `git init`
-- Lembrar de excluir a pasta __.git__ se já houver
+- Simulação de carrinho de compras e atualização de estado.
+- Questionários interativos e cálculo de pontuação.
+- Telas de login, painel e apresentação de projeto.
+- Prática de componentes, eventos, navegação e estilos CSS.
 
-2. No Github Desktop, ir na opção __Add existing__ e selecionar
-a pasta do projeto
+## Tecnologias
 
-3. Escrever algo no _Summary_, clicar em __commit__ e depois __Publish__
+JavaScript · React · Next.js · CSS
 
-__ATENÇÃO__: lembrar de deixar __público__, desmarcando 
-a opção _"keep this code private"_
+## Sobre
 
-## Como criar um projeto em React com NextJS
-Para criar um novo projeto em React usando o NextJS, faça:
-1. Abrir o __cmd__ na pasta deseja e rodar o comando `npx create-next-app`
-2. Marcar para __não__ usar _TypeScript_. Os demais deixar padrão.
+Registro de uma etapa inicial da minha formação em desenvolvimento web. As telas e exercícios são demonstrativos e não representam sistemas internos ou produtos oficiais da Serasa.
 
-Para rodar um projeto em React basta rodar o comando `npm run dev`
+As anotações originais sobre Git e Next.js permanecem disponíveis no histórico de versões do repositório.
+
+## Executar localmente
+
+Com Node.js e npm compatíveis com as dependências instalados:
+
+```bash
+git clone https://github.com/Rickmachado05/transforme-se-serasa-react-1.git
+cd transforme-se-serasa-react-1
+npm install
+npm run dev
+```
+
+Abra o endereço informado pelo Next.js (normalmente http://localhost:3000).
+
+**Henrique Machado Souza** · [GitHub](https://github.com/Rickmachado05)
